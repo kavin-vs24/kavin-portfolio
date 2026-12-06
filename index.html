@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kavin V S | Mechanical Engineering Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <b>KAVIN<span> V S</span></b>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <div class="tag">Mechanical Engineering Student</div>
+    <h1>KAVIN <span>V S</span></h1>
+    <p>Mechanical Engineering Student | Design &amp; Automation Enthusiast | Aspiring Innovator</p>
+    <div class="btns">
+      <a class="btn fill" href="#projects">View Projects</a>
+      <button class="btn" onclick="document.getElementById('m').classList.add('on')">Resume</button>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+  </div>
+ <img class="photo" src="image/profile.jpg.jpeg" alt="Photo of Kavin V S" style="object-fit: cover; object-position: center top;">
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="max-width:760px;color:var(--muted)">
+    I am a first-year Mechanical Engineering student at KPR Institute of Engineering and Technology, Coimbatore, with a strong interest in mechanical design, manufacturing, and automation. I enjoy exploring innovative ideas, developing practical engineering solutions, and working on hardware-based projects. I am continuously improving my technical skills in engineering design and programming. My goal is to become a skilled mechanical engineer and contribute to innovative industrial technologies.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="chips">
+    <div class="chip">Fusion 360</div>
+    <div class="chip">C Programming</div>
+    <div class="chip">Python</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>ISL to Audio</h3>
+      <p>A project that converts Indian Sign Language into audio, helping bridge communication between signers and non-signers.</p>
+      <a href="https://github.com/kavin-vs24" target="_blank" rel="noopener">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Urban Grievances</h3>
+      <p>A project focused on reporting and addressing everyday civic problems in urban areas.</p>
+      <a href="https://github.com/kavin-vs24" target="_blank" rel="noopener">View on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>B.E. Mechanical Engineering</h3>
+    <p style="margin:0">KPR Institute of Engineering and Technology, Coimbatore<br>Expected graduation: 2030</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <a href="tel:9942745645"><small>Phone</small>9942745645</a>
+    <a href="mailto:kavinvelu1@gmail.com"><small>Email</small>kavinvelu1@gmail.com</a>
+    <a href="https://github.com/kavin-vs24" target="_blank" rel="noopener"><small>GitHub</small>github.com/kavin-vs24</a>
+    <a href="https://www.linkedin.com/in/kavin-v-s-38b1453ba" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/kavin-v-s</a>
+  </div>
+</section>
+
+<footer>© 2026 Kavin V S</footer>
+
+<!-- Resume pop-up: click anywhere to close -->
+<div id="m" onclick="this.classList.remove('on')">
+  <button class="btn fill">Close</button>
+  <img src="image/resume.jpg.jpeg" alt="Resume of Kavin V S">
+</div>
+
+</body>
+</html>
